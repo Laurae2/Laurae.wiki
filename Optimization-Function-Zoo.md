@@ -1257,6 +1257,8 @@ This is useful for debugging purposes as it allows you to find out what function
 
 This is what happens when you run SANN optim on the full zoo:
 
+![SANN optim zoo](https://cloud.githubusercontent.com/assets/9083669/23220515/8ed33ca8-f922-11e6-85eb-636afc9b6d1c.png)
+
 ```r
 01/47 in  8.0668 seconds:    19.900286, supposed     0.000000 =>    19.900286 difference [Ackley Function]
 02/47 in  5.4058 seconds:     0.130773, supposed     0.000000 =>     0.130773 difference [Bukin Function number 6]
