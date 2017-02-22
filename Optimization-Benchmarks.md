@@ -5,6 +5,7 @@
 * SANN extra parameters: `maxit=1000000`, `temp=4`, `tmax=5`
 * L-BFGS-B knows the function parameter bounds (provided)
 * CG uses Fletcher–Reeves update
+* Matching with the expected value has a tolerance of `1e-5`
 
 # Acronyms
 
